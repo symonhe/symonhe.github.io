@@ -23,6 +23,9 @@
      margin-top:18px}
   h1 .a{color:var(--accent)}
   .lede{color:var(--muted);font-size:clamp(17px,2.4vw,21px);margin-top:20px;max-width:56ch}
+  /* Section intro. Needs its own bottom margin: .card has no margin-top, so without
+     this the first card sits flush against the paragraph above it. */
+  .sub{color:var(--muted);font-size:16px;margin:0 0 26px;max-width:60ch}
   h2{font-size:14px;font-weight:900;letter-spacing:.34em;text-transform:uppercase;
      color:var(--muted);margin:56px 0 18px}
   .card{display:block;text-decoration:none;color:inherit;background:rgba(255,255,255,.07);
@@ -72,7 +75,7 @@
   </a>
 
   <h2>Jim's half</h2>
-  <p class="lede" style="margin-top:0;font-size:16px">Jim is the other host. He keeps his
+  <p class="sub">Jim is the other host. He keeps his
   own work on his own account, so whoever built the thing is the one who maintains it.
   <a href="https://github.com/jbreese1" style="color:var(--accent)">github.com/jbreese1</a></p>
 
