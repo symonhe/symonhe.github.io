@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homebrew Club skills</title>
+<meta name="description" content="Free Claude Code skills from the Homebrew Club. Install and use today.">
+<style>
+  :root{
+    --ink:#F4F2EC; --accent:#FF7A59; --chrome:#241046;
+    --bg:radial-gradient(1200px 900px at 50% 104%,rgba(255,122,89,.22),transparent 62%),
+         linear-gradient(150deg,#2b1470,#6d1f7a 52%,#a8306e);
+    --muted:rgba(244,242,236,.66);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{min-height:100vh;background:var(--bg);background-attachment:fixed;color:var(--ink);
+       font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;line-height:1.5;
+       padding:6vh 20px 12vh;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto}
+  .kicker{color:var(--accent);font-weight:800;letter-spacing:.5em;text-transform:uppercase;
+          font-size:13px}
+  h1{font-size:clamp(38px,7vw,64px);font-weight:900;letter-spacing:-2px;line-height:1.02;
+     margin-top:18px}
+  h1 .a{color:var(--accent)}
+  .lede{color:var(--muted);font-size:clamp(17px,2.4vw,21px);margin-top:20px;max-width:56ch}
+  h2{font-size:14px;font-weight:900;letter-spacing:.34em;text-transform:uppercase;
+     color:var(--muted);margin:56px 0 18px}
+  .card{display:block;text-decoration:none;color:inherit;background:rgba(255,255,255,.07);
+        border-left:8px solid var(--accent);border-radius:16px;padding:24px 26px;margin-bottom:14px;
+        transition:background .15s ease,transform .15s ease}
+  .card:hover{background:rgba(255,255,255,.12);transform:translateX(3px)}
+  .card h3{font-size:24px;font-weight:900;letter-spacing:-.4px}
+  .card p{color:rgba(244,242,236,.82);font-size:16px;margin-top:7px}
+  .ep{color:var(--accent);font-weight:800;font-size:12px;letter-spacing:.22em;
+      text-transform:uppercase;margin-bottom:8px}
+  pre{background:var(--chrome);border-radius:12px;padding:18px 20px;overflow-x:auto;
+      font-size:14px;margin-top:14px}
+  code{font-family:Menlo,'SF Mono',ui-monospace,monospace;color:var(--ink)}
+  .foot{margin-top:60px;color:var(--muted);font-size:15px}
+  .foot a{color:var(--accent)}
+  @media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Homebrew Club</div>
+  <h1>Skills we <span class="a">actually use</span>, free.</h1>
+  <p class="lede">Two non-technical builders opening up their terminals once a week.
+  Everything we show is here. No signup, no email, MIT licensed.</p>
+
+  <h2>Sy's skills</h2>
+
+  <a class="card" href="https://github.com/symonhe/homebrew-club/tree/main/skills/zettelkasten">
+    <div class="ep">Episode 2</div>
+    <h3>zettelkasten</h3>
+    <p>A slip box that lives in a folder. Capture atomic notes, tag them, link them, and
+    ask the box what you already know. Local markdown files, no database, no account.
+    It is an Obsidian vault as-is.</p>
+  </a>
+
+  <a class="card" href="https://github.com/symonhe/homebrew-club/tree/main/skills/backlog">
+    <div class="ep">Episode 1</div>
+    <h3>backlog</h3>
+    <p>Capture work you want done later, ranked, in your own words.</p>
+  </a>
+
+  <a class="card" href="https://github.com/symonhe/homebrew-club/tree/main/skills/burndown">
+    <div class="ep">Episode 1</div>
+    <h3>burndown</h3>
+    <p>Work through it unattended across all your projects, commit what passes, and stop
+    safely when the budget runs out.</p>
+  </a>
+
+  <h2>Jim's half</h2>
+  <p class="lede" style="margin-top:0;font-size:16px">Jim is the other host. He keeps his
+  own work on his own account, so whoever built the thing is the one who maintains it.
+  <a href="https://github.com/jbreese1" style="color:var(--accent)">github.com/jbreese1</a></p>
+
+  <a class="card" href="https://instantowl.com">
+    <div class="ep">Episode 3</div>
+    <h3>InstantOwl</h3>
+    <p>Jim's own dictation app, built because no note app fit the way he works. One tap,
+    talk, and it comes back as a spec, an email draft, or your tasks. The episode is the
+    build story. Free at time of recording.</p>
+  </a>
+
+  <a class="card" href="https://github.com/jbreese1/claude-workflow-starter">
+    <div class="ep">Jim</div>
+    <h3>claude-workflow-starter</h3>
+    <p>Bootstraps Claude Code on a new web app project with rules, memory, a code review
+    framework and a commit gate.</p>
+  </a>
+
+  <a class="card" href="https://github.com/jbreese1/claude-mining-prompt">
+    <div class="ep">Jim</div>
+    <h3>claude-mining-prompt</h3>
+    <p>A copy-paste prompt that makes Claude Code audit your own session transcripts and
+    report where your workflow hurts.</p>
+  </a>
+
+  <h2>Installing the skills</h2>
+<pre><code>git clone https://github.com/symonhe/homebrew-club.git
+mkdir -p ~/.claude/skills
+cp -r homebrew-club/skills/* ~/.claude/skills/</code></pre>
+  <p class="lede" style="font-size:16px">Restart Claude Code. The prompts need no install
+  at all, they are just text.</p>
+
+  <p class="foot">
+    Watch: <a href="https://youtube.com/@homebrewclub">youtube.com/@homebrewclub</a><br>
+    Source: <a href="https://github.com/symonhe/homebrew-club">github.com/symonhe/homebrew-club</a><br>
+    Prompts for beginners, no terminal: <a href="/shippedorshiny">Shipped or Shiny</a>
+  </p>
+</div>
+</body>
+</html>
